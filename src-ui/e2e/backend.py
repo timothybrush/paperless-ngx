@@ -74,6 +74,10 @@ def seed_database() -> None:
             content_type__app_label="documents",
             codename="view_uisettings",
         ),
+        Permission.objects.get(
+            content_type__app_label="documents",
+            codename="view_savedview",
+        ),
     )
 
     inbox = Tag.objects.create(name="Inbox", is_inbox_tag=True, owner=admin)
